@@ -4,7 +4,7 @@ Native iPhone app (Swift / SwiftUI) on a Supabase backend: a social drink tracke
 Crews start a **Night**, log drinks with one tap, share a live feed and disposable-camera photos, and get a story-style
 **morning recap**. The product is framed around **memories and nights out, never volume**.
 
-Full context (state, what's next, rules): vault note `~/Documents/Projects/personal-os/projects/Rounds/Rounds.md`. Read it first when reachable.
+Full context (state, what's next, rules) lives outside this repo; read the project note your global instructions point to, when reachable.
 Same folder: `Rounds roadmap.md`, `Rounds Supabase setup.md`.
 
 ## Stack
