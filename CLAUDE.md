@@ -4,17 +4,15 @@ A social drink tracker for nights out with friends. Native iPhone app (Swift / S
 Crews start a **Night** together, log drinks with one tap, share a live feed and disposable-camera photos,
 and wake up to a story-style **morning recap**. The product is framed around **memories and nights out, never volume**.
 
-Before starting, read the project note in the maintainer's personal OS:
-`~/Documents/Projects/personal-os/projects/Rounds/Rounds.md`, with the current state, what's next and the rules.
-The roadmap and the Supabase setup guide are in the same folder (`Rounds roadmap.md`, `Rounds Supabase setup.md`).
-The roadmap is ticked off automatically from commits. New docs go there too: this repo keeps only README.md and this file.
+The project's notes, roadmap and guides live outside this repo; your global instructions say where to find them.
+New docs go there too: this repo keeps only README.md and this file.
 Leave the sections marked `<!-- auto -->` alone, because the sync agent rewrites them.
 
 ## Hard rules
 
 ### Git & attribution
-- Commits are authored **only** as `dariangermann <dariangermann@gmail.com>` (GitHub: `germanndarian`).
-  Commit with `git -c user.name="dariangermann" -c user.email="dariangermann@gmail.com" commit …`.
+- Commits are authored **only** as `dariangermann <290981132+germanndarian@users.noreply.github.com>` (GitHub: `germanndarian`).
+  Commit with `git -c user.name="dariangermann" -c user.email="290981132+germanndarian@users.noreply.github.com" commit …`.
 - **No** `Co-Authored-By: Claude …` trailers and **no** "Generated with Claude Code" lines in commits or PR descriptions.
 - Never use or reference the `ia24germannd` GitHub account.
 - `main` is protected: work on a branch (`feature/…`, `chore/…`, `fix/…`), open a PR, and the **Build & test** CI check must pass.
